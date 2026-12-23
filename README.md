@@ -4,6 +4,8 @@ I'm an M.Sc. student in AI and computer science at Amirkabir University of Techn
 B.Sc. in computer science from University of Isfahan
 
 [Google Scholar](https://scholar.google.com/citations?user=Wdca_BAAAAAJ&hl=en)
+[ORCID](https://orcid.org/0009-0009-4627-9709)
+[Gmail](masfaromahdi@gmail.com)
 
 ## Journal articles
 
